@@ -2685,25 +2685,25 @@ background: "transparent",
 ) : (
 <div
 style={{
-display: isMobile ? "none" : "block",
-fontWeight: 900,
-fontSize: "clamp(42px, 8vw, 96px)",
+display: "flex",
+justifyContent: "center",
+alignItems: "center",
 width: "100%",
-lineHeight: 0.82,
-maxWidth: "100%",
-overflow: "visible",
-textAlign: "center",
-letterSpacing: 2,
+marginTop: 10,
 marginBottom: 20,
-color: "rgba(238, 8, 169, 0.72)",
-textShadow: `
-0 0 4px rgba(236,72,153,0.75),
-0 0 8px rgba(168,85,247,0.45)
-`,
-animation: "glowPulse 1.5s ease-in-out infinite alternate",
 }}
 >
-UNBOUND
+<img
+src="/unbound-logo.png"
+alt="UNBOUND"
+style={{
+width: "100%",
+maxWidth: 650,
+height: "auto",
+objectFit: "contain",
+background: "transparent",
+}}
+/>
 </div>
 )}
 
